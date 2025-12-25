@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(0, 0, 0);
+
+}
+header{
+    text-align: center;
+    margin-top: 0%;
+    background-color: rgba(34, 0, 129, 0.822);
+    background: linear-gradient(90deg, rgba(34, 0, 129, 0.822) 0%, rgba(65, 106, 238, 0.596) 100%);
+}
+.titulo{
+    font-size: 40px;
+    color: rgb(194, 70, 70);
+    text-shadow: 5px 5px 2px rgb(0, 0, 0);
+}
+/* No seu CSS */
+button {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d91aff;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+body {
+    font-family: 'Sekuya', serif; /* Use serif como fallback */
+}
+img {
+    width: 19%;
+    height: 19%;
+    margin: 20px auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+}
+
+p.mensagem{
+    font-size: 100%;
+    color: rgb(255, 255, 255);
+    text-shadow: 3px 3px 2px rgb(0, 0, 0);
+}
+p.mensagem2{
+    font-size: 100%;
+    color: rgb(255, 255, 255);
+    text-shadow: 3px 3px 2px rgb(0, 0, 0);
+}
